@@ -50,6 +50,7 @@ if (backButton) {
 }
 
 
+
 /* audio ! */
 
 const audio = document.getElementById("background-sound");
@@ -57,7 +58,7 @@ const soundButton = document.querySelector(".sound-label");
 
 if (audio && soundButton) {
 
-  /* update sound label and icon */
+  /* update sound label and icon ! */
 
   function updateSoundButton() {
 
@@ -71,20 +72,12 @@ if (audio && soundButton) {
 
   }
 
+  /* start with sound off ! */
 
-  /* try autoplay */
+  audio.pause();
+  updateSoundButton();
 
-  audio.play().then(function() {
-    updateSoundButton();
-  }).catch(function() {
-
-    // some browsers block autoplay
-    soundButton.textContent = "PLAY SOUND";
-    soundButton.classList.add("sound-off");
-
-  });
-
-
+  
   /* sound on & off ! */
 
   soundButton.addEventListener("click", function() {
@@ -94,8 +87,7 @@ if (audio && soundButton) {
       audio.play().then(function() {
         updateSoundButton();
       }).catch(function() {
-        soundButton.textContent = "PLAY SOUND";
-        soundButton.classList.add("sound-off");
+        updateSoundButton();
       });
 
     } else {
