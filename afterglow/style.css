@@ -321,6 +321,7 @@ canvas { display: block; }
   border: none;
   padding: 0;
   color: white;
+  opacity: 0;
   font-size: 28px;
   cursor: pointer;
 }
