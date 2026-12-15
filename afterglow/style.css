@@ -49,6 +49,86 @@ canvas { display: block; }
   z-index: 10;
   pointer-events: none;
 }
+
+
+#logo,
+#waiting-logo {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+#logo:hover,
+#waiting-logo:hover {
+  opacity: 0.6;
+}
+
+#about-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.94);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+#about-content {
+  position: relative;
+  width: 38%;
+  max-height: 85vh;
+  overflow-y: auto;
+  text-align: left;
+  color: #bce9ef;
+  font-family: "Greta Display Pro Regular", serif;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+#about-content h2 {
+  color: white;
+  font-family: "Greta Display Pro Italic", serif;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: normal;
+  margin: 0 40px 24px 0;
+}
+
+#about-content p {
+  margin: 0 0 18px;
+}
+
+#about-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#about-close:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  #about-content {
+    width: 80%;
+    font-size: 16px;
+  }
+}
+
+@media print {
+  #about-popup {
+    display: none !important;
+  }
+}
+
 #description {
   position: fixed;
   bottom: 10%;
@@ -174,4 +254,95 @@ canvas { display: block; }
 
 #camera:hover {
   opacity: 0.6;
+}
+
+
+#about-button {
+  position: fixed;
+  top: calc(4.5% + 48px);
+  right: 4%;
+  background: none;
+  border: none;
+  padding: 0;
+  color: white;
+  font-family: "Greta Display Pro Regular", serif;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+#about-button:hover {
+  opacity: 0.6;
+}
+
+#about-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.94);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+#about-content {
+  position: relative;
+  width: 38%;
+  max-height: 85vh;
+  overflow-y: auto;
+  text-align: left;
+  color: #bce9ef;
+  font-family: "Greta Display Pro Regular", serif;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+#about-content h2 {
+  color: white;
+  font-family: "Greta Display Pro Italic", serif;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: normal;
+  margin: 0 40px 24px 0;
+}
+
+#about-content p {
+  margin: 0 0 18px;
+}
+
+#about-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#about-close:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  #about-content {
+    width: 80%;
+    font-size: 16px;
+  }
+
+  #about-button {
+    font-size: 14px;
+  }
+}
+
+@media print {
+  #about-button,
+  #about-popup {
+    display: none !important;
+  }
 }

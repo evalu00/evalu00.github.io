@@ -1,6 +1,6 @@
 function updateMoon() {
   let now = new Date();
-  let newMoon = new Date("2000-01-06T18:14:00Z");
+  let newMoon = new Date("2026-12-08T19:51:00Z");
   let lunarCycle = 29.530588;
   let days = (now - newMoon) / 86400000;
   let moonAge = ((days % lunarCycle) + lunarCycle) % lunarCycle;
