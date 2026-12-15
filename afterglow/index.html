@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>afterglow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="waiting">
+    <h1>afterglow</h1>
+    <p>Coastal bioluminescence viewing begins at<br>20:30:00 local time</p>
+  </div>
+
+  <iframe id="experience" title="Bioluminescent water"></iframe>
+  <div id="logo">afterglow</div>
+
+<button id="camera">
+  <img src="./images/magnifying.png">
+</button>
+
+  <div id="description">
+    <h2 id="description-title"></h2>
+    <p id="description-text"></p>
+  </div>
+
+  <div id="moon-info">
+    <svg id="moon-icon" viewBox="0 0 24 24"
+    ></svg>
+    <span id="moon-phase"></span>
+  </div>
+
+  <div id="datetime"></div>
+<script src="time.js"></script>
+<script src="moon.js"></script>
+<script src="viewing.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script src="capture.js"></script>
+</body>
+</html>
