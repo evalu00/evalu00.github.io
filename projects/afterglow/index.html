@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>afterglow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="waiting">
+    <h1 id="waiting-logo">afterglow</h1>
+    <p>Coastal bioluminescence viewing begins at<br>20:30:00 local time</p>
+  </div>
+
+  <iframe id="experience" title="Bioluminescent water"></iframe>
+
+  <div id="logo">afterglow</div>
+
+  <button id="camera">
+    <img src="./images/save.webp">
+  </button>
+
+  <div id="description">
+    <h2 id="description-title"></h2>
+    <p id="description-text"></p>
+  </div>
+
+  <div id="moon-info">
+    <svg id="moon-icon" viewBox="0 0 24 24"></svg>
+    <span id="moon-phase"></span>
+  </div>
+
+  <div id="datetime"></div>
+
+
+  <div id="about-popup">
+       <button id="about-close">×</button>
+       
+    <div id="about-content">
+
+      <h2>about afterglow</h2>
+
+      <p>
+        Afterglow is an interactive web-based experience that explores the ephemeral nature of coastal bioluminescence, a naturally occurring phenomenon in which certain marine organisms emit light in response to physical disturbances.
+      </p>
+
+      <p>
+        The website is only accessible between 20:30:00 and 05:30:00 based on visitor's local time, with three stages of the experience corresponding to different periods of the lunar cycle. As lunar illumination decreases, the density, sensitivity, and intensity of the simulated bioluminescence increase.
+      </p>
+
+    </div>
+  </div>
+
+
+  <script src="time.js"></script>
+  <script src="moon.js"></script>
+  <script src="viewing.js"></script>
+  <script src="capture.js"></script>
+  <script src="about.js"></script>
+
+</body>
+</html>
